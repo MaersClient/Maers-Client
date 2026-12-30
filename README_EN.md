@@ -8,7 +8,7 @@
   <img src="assets/banners/status-en.svg" alt="In development" height="25">
 </p>
 
-<p align="center"><a href="FEATURES.md#english">Features</a> · <a href="FAQ.md#english">FAQ</a> · <a href="CHANGELOG.md#english">Changelog</a> · <a href="https://t.me/maersclient_bot">Telegram</a> · <a href="https://www.tiktok.com/@maersclient">TikTok</a></p>
+<p align="center"><a href="FEATURES.md#english">Features</a> · <a href="FAQ.md#english">FAQ</a> · <a href="CHANGELOG.md#english">Changelog</a> · <a href="https://t.me/maersclient_bot">Telegram</a> · <a href="https://www.tiktok.com/@maersclient">TikTok</a> · <a href="https://www.youtube.com/watch?v=piLr9T7X-8Y">YouTube</a></p>
 
 # Maers Client for DDNet
 
@@ -91,6 +91,8 @@ These are individual test results and runs. Times depend on the map version, cli
 **[Telegram · @maersclient_bot](https://t.me/maersclient_bot)** is the official bot for joining the private project channel. The channel covers development news, updates and early previews.
 
 **[TikTok · @maersclient](https://www.tiktok.com/@maersclient)** features map runs, PilotBot and FentBot demonstrations, gameplay clips and edits.
+
+**[▶ Watch Maers Client on YouTube](https://www.youtube.com/watch?v=piLr9T7X-8Y)**
 
 [Frequently asked questions](FAQ.md#english) · [Changelog](CHANGELOG.md#english)
 

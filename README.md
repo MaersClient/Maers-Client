@@ -8,7 +8,7 @@
   <img src="assets/banners/status-ru.svg" alt="В разработке" height="25">
 </p>
 
-<p align="center"><a href="FEATURES.md">Все функции</a> · <a href="FAQ.md">FAQ</a> · <a href="CHANGELOG.md">Обновления</a> · <a href="https://t.me/maersclient_bot">Telegram</a> · <a href="https://www.tiktok.com/@maersclient">TikTok</a></p>
+<p align="center"><a href="FEATURES.md">Все функции</a> · <a href="FAQ.md">FAQ</a> · <a href="CHANGELOG.md">Обновления</a> · <a href="https://t.me/maersclient_bot">Telegram</a> · <a href="https://www.tiktok.com/@maersclient">TikTok</a> · <a href="https://www.youtube.com/watch?v=piLr9T7X-8Y">YouTube</a></p>
 
 # Maers Client для DDNet
 
@@ -91,6 +91,8 @@
 **[Telegram · @maersclient_bot](https://t.me/maersclient_bot)** — официальный бот для перехода в закрытый канал. В канале выходят новости разработки, обновления и первые показы новых функций.
 
 **[TikTok · @maersclient](https://www.tiktok.com/@maersclient)** — прохождения карт, демонстрации PilotBot и FentBot, игровые ролики и монтажи.
+
+**[▶ Смотреть видео Maers Client на YouTube](https://www.youtube.com/watch?v=piLr9T7X-8Y)**
 
 [Частые вопросы](FAQ.md) · [История изменений](CHANGELOG.md)
 

@@ -40,7 +40,7 @@ FlyBot управляет совместным полётом основного
 
 ### Где посмотреть демонстрации Maers Client?
 
-В [TikTok @maersclient](https://www.tiktok.com/@maersclient) выходят игровые ролики и прохождения. В самом репозитории есть [маршрут FentBot Mid](assets/videos/fentbot-mid.mp4), [видео PilotBot](assets/videos/pilotbot.mp4), [демонстрация визуальных эффектов](assets/videos/visuals.mp4) и [снимок меню](assets/images/menu.jpg).
+[Смотреть видео Maers Client на YouTube](https://www.youtube.com/watch?v=piLr9T7X-8Y). В [TikTok @maersclient](https://www.tiktok.com/@maersclient) выходят игровые ролики и прохождения. В самом репозитории есть [маршрут FentBot Mid](assets/videos/fentbot-mid.mp4), [видео PilotBot](assets/videos/pilotbot.mp4), [демонстрация визуальных эффектов](assets/videos/visuals.mp4) и [снимок меню](assets/images/menu.jpg).
 
 ### Где скачать клиент или посмотреть исходники?
 
@@ -96,7 +96,7 @@ Yes. [@maersclient_bot](https://t.me/maersclient_bot) is the official bot for jo
 
 ### Where can I see gameplay?
 
-See [TikTok @maersclient](https://www.tiktok.com/@maersclient), the [FentBot Mid route](assets/videos/fentbot-mid.mp4), the [PilotBot clip](assets/videos/pilotbot.mp4), the [visual showcase](assets/videos/visuals.mp4) and the [menu screenshot](assets/images/menu.jpg).
+Watch [Maers Client on YouTube](https://www.youtube.com/watch?v=piLr9T7X-8Y) or see [TikTok @maersclient](https://www.tiktok.com/@maersclient), the [FentBot Mid route](assets/videos/fentbot-mid.mp4), the [PilotBot clip](assets/videos/pilotbot.mp4), the [visual showcase](assets/videos/visuals.mp4) and the [menu screenshot](assets/images/menu.jpg).
 
 ### Does the repository include a download or source code?
 
